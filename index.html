@@ -1,99 +1,112 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <script src="js/jquery-3.7.1.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
+    <title>Innovación Deportiva</title>
 
-    <title>Innovacion Deportiva</title>
-    <!----Creacion de estilos-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
     <style>
-        .jumbotron {
-            background-color: darkturquoise;
+        header {
+            background-color: rgb(54, 64, 65);
             color: white;
-            padding: 100px 25px;
             text-align: center;
+            padding: 100px 25px;
         }
 
-        .container-fluid {
-            padding: 40px 50px;
+        header p {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .btn-custom-subscribe {
+            background-color: #000;
+            color: white;
+            border: none;
+        }
+
+        .btn-custom-subscribe:hover {
+            background-color: #333;
+        }
+
+        section {
+            padding: 60px 20px;
         }
 
         .bg-gray {
             background-color: #DCDCDC;
         }
 
-        /* Logo */
-        .logo-bar {
-            background-color: #1a1a2e;
-            padding: 10px 30px;
-            display: flex;
-            align-items: center;
-        }
-
-        .logo-img {
-            height: 55px;
-            object-fit: contain;
-        }
-
-        /* Imagen destacada */
-        .img-destacada {
-            border-radius: 12px;
-            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
-            border: 3px solid darkturquoise;
-            max-width: 100%;
-        }
-
-        /* Seccion innovacion */
-        .seccion-innovacion {
-            background-color: #1a1a2e;
-            color: white;
+        /* PRODUCTOS */
+        .productos-section {
             text-align: center;
-            padding: 40px 50px;
         }
 
-        .seccion-innovacion h2 {
-            color: #00ced1;
+        .productos-section img {
+            width: 100%;
+            max-width: 180px;
+            margin: 0 auto;
+            display: block;
+        }
+
+        /* TIENDA */
+        .tienda-section {
+            background-color: #f8f9fa;
+            text-align: center;
+        }
+
+        .tienda-img {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        h2, h3 {
+            font-weight: bold;
+        }
+
+        .producto {
+            margin-bottom: 30px;
+        }
+
+        /* EQUIPO DE TRABAJO */
+        .team-section {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .team-member img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
             margin-bottom: 15px;
         }
 
-        .seccion-innovacion p {
-            max-width: 700px;
-            margin: 0 auto;
-            font-size: 1.05rem;
-            line-height: 1.7;
+        .team-member p {
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 10px;
         }
 
-        /* Video YouTube */
-        .seccion-video {
-            background-color: #f4f4f4;
+        .team-member h5 {
+            font-weight: bold;
+            margin-bottom: 2px;
+        }
+
+        .team-member span {
+            display: block;
+            font-size: 1rem;
+            color: #333;
+        }
+
+        /* PIE DE PÁGINA */
+        footer {
+            background-color: #212529;
+            color: white;
+            padding: 20px 0;
             text-align: center;
-            padding: 40px 50px;
-        }
-
-        .seccion-video h2 {
-            margin-bottom: 20px;
-        }
-
-        .video-responsive {
-            position: relative;
-            padding-bottom: 42%;
-            height: 0;
-            max-width: 720px;
-            margin: 0 auto;
-            overflow: hidden;
-        }
-
-        .video-responsive iframe {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            border-radius: 8px;
         }
     </style>
 </head>
@@ -101,182 +114,159 @@
 <body>
 
     <header>
-        <!-- Logo -->
-        <div class="logo-bar">
-            <img src="Imágenes/logo.png" alt="Logo Innovacion Deportiva" class="logo-img">
-        </div>
-        <div class="jumbotron">
-            <h1>Innovacion Deportiva</h1>
-            <p>Todo en articulos y marcas reconocidas</p>
+        <div class="container">
+            <h1 class="display-4">Innovación Deportiva</h1>
+            <p class="lead mt-3">
+                Encuentra el mejor calzado, ropa y equipo deportivo de alta calidad para potenciar tu rendimiento.
+            </p>
 
-            <form class="form-inline">
-                <input type="email" else="50" placeholder="Direccion de correo">
-                <button class="btn btn-dark">Suscribirse</button>
+            <form class="d-flex justify-content-center mt-4">
+                <input class="form-control me-2" type="email" placeholder="Dirección de Correo" style="max-width: 300px;">
+                <button type="submit" class="btn btn-custom-subscribe">Suscribirse</button>
             </form>
         </div>
     </header>
 
-    <section class="container-fluid ">
-        <div class="row">
-            <div class="col-sm-8">
-                <h2>Acerca de nuestra compañia</h2>
-                <h4>
-                    Somos una empresa que ofrece lo mejor en ropa, calzado y equipo
-                    para todos los deportes con la mas alta calidad y de las marcas mas
-                    reconocidas.
-                </h4>
-                <p>
-                    Fabricamos, importamos y exportamos todo tipo de articulos
-                    deportivos y textil deportiva para las diferentes áreas del deporte.
-                </p>
-                <a href="pagina2.html" class="btn btn-primary">Mas Informacion</a>
+    <section class="container-fluid bg-gray">
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <h2>Acerca de nuestra compañía</h2>
+                <p>Somos una empresa que ofrece lo mejor en ropa, calzado y equipo deportivo.</p>
+                
+                <a href="index2.html" class="btn btn-primary">Más información</a>
             </div>
-            <div class="col-sm-4">
-                <img src="Imágenes/acerca_de.png" alt="Acerca de" class="img-destacada">
+
+            <div class="col-md-4 text-center">
+                <img src="acerca.png" class="img-fluid rounded shadow" alt="Acerca de">
             </div>
         </div>
     </section>
-    <!----Seccion nuestros valores-->
+
     <section class="container-fluid bg-gray">
-        <div class="row">
-            <div class="col-sm-4">
-                <img src="Imágenes/valores.png" alt="Valores">
+        <div class="row align-items-center">
+            <div class="col-md-4 text-center">
+                <img src="valores.png" class="img-fluid rounded shadow" alt="Valores">
             </div>
-            <div class="col-sm-8">
-                <h2>MISIÓN</h2>
-                <p>
-                    Satisfacer las necesidades de nuestros clientes, creando y comercializando
-                    articulos de buena calidad.
-                </p>
 
-                <h2>VISIÓN</h2>
-                <p>
-                    Ser una empresa líder en la venta de productos a nivel nacional
-                    e internacional.
-                </p>
-
-                <h2>VALORES</h2>
+            <div class="col-md-8">
+                <h2>Nuestros Valores</h2>
+                <h3>MISIÓN</h3>
+                <p>Satisfacer las necesidades de nuestros clientes.</p>
+                <h3>VISIÓN</h3>
+                <p>Ser líderes en productos deportivos.</p>
+                <h3>VALORES</h3>
                 <p>Compromiso, Honestidad, Innovación y Respeto</p>
             </div>
         </div>
     </section>
-    <section class="container-fluid text-center">
-        <h2>NUESTROS PRODUCTOS</h2>
-        <H4>Lo que ofrecemos</H4>
-        <br>
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-4 producto-item">
-                    <img src="Imágenes/imagen1.png" alt="Calzado">
-                    <h3>CALZADO</h3>
-                    <p>Lo mejor en calzado deportivo</p>
-                </div>
-                <div class="col-sm-4 producto-item">
-                    <img src="Imágenes/imagen2.png" alt="Ropa">
-                    <h3>ROPA</h3>
-                    <p>Gran variedad de ropa deportiva</p>
-                </div>
-                <div class="col-sm-4 producto-item">
-                    <img src="Imágenes/imagen3.png" alt="Balones">
-                    <h3>BALONES</h3>
-                    <p>Muchos diseños y colores</p>
-                </div>
+
+    <section class="productos-section container-fluid">
+        <h2>Nuestros Productos</h2>
+        <p class="mx-auto" style="max-width: 400px;">Lo que ofrecemos</p>
+
+        <div class="row mt-4">
+            <div class="col-md-4 producto">
+                <img src="imagen11.png" alt="Calzado">
+                <h5>Calzado Deportivo</h5>
+                <p>Zapatillas cómodas y resistentes.</p>
             </div>
 
-            <div class="row justify-content-center">
-                <div class="col-sm-4 producto-item">
-                    <img src="Imágenes/imagen4.png" alt="Uniformes">
-                    <h3>UNIFORMES</h3>
-                    <p>Elige el color y estilo preferido</p>
-                </div>
-                <div class="col-sm-4 producto-item">
-                    <img src="Imágenes/imagen5.png" alt="Accesorios">
-                    <h3>ACCESORIOS</h3>
-                    <p>Selecciona tu accesorio deportivo favorito</p>
-                </div>
+            <div class="col-md-4 producto">
+                <img src="imagen22.png" alt="Ropa">
+                <h5>Ropa Deportiva</h5>
+                <p>Comodidad y estilo para entrenar.</p>
+            </div>
+
+            <div class="col-md-4 producto">
+                <img src="imagen33.png" alt="Equipo">
+                <h5>Equipo Deportivo</h5>
+                <p>Accesorios para mejorar tu rendimiento.</p>
             </div>
         </div>
-    </section>
-    <section class="container-fluid text-center bg-gray">
-        <h2>Equipo de trabajo</h2>
-        <h4>Asistencia inmediata y personalizada</h4>
-        <br>
-        <div class="row">
-            <div class="col-sm-3">
-                <img src="Imágenes/ser1.png" alt="Juan Escobar" class="rounded-circle">
-                <p><small>Asignación de posiciones, coordinar y analizar las funciones administrativas</small></p>
-                <h4>Juan Escobar</h4>
-                <p>Gerente general</p>
+
+        <div class="row mt-4 justify-content-center">
+            <div class="col-md-4 producto">
+                <img src="imagen44.png" alt="Accesorios">
+                <h5>Accesorios</h5>
+                <p>Complementos deportivos esenciales.</p>
             </div>
-            <div class="col-sm-3">
-                <img src="Imágenes/ser2.png" alt="Adriana Fuentes" class="rounded-circle">
-                <p><small>Optimizar los resultados de las ventas de la organización.</small></p>
-                <h4>Adriana Fuentes</h4>
-                <p>Ejecutiva de ventas</p>
-            </div>
-            <div class="col-sm-3">
-                <img src="Imágenes/ser3.png" alt="Pedro Arana" class="rounded-circle">
-                <p><small>Gestionar, planificar y controlar las finanzas de la organización.</small></p>
-                <h4>Pedro Arana</h4>
-                <p>Gerente financiero</p>
-            </div>
-            <div class="col-sm-3">
-                <img src="Imágenes/ser4.png" alt="Vicky Figueroa" class="rounded-circle">
-                <p><small>Planear, coordinar y supervisar las actividades profesionales.</small></p>
-                <h4>Vicky Figueroa</h4>
-                <p>Gerente de recursos humanos</p>
+
+            <div class="col-md-4 producto">
+                <img src="imagen55.png" alt="Entrenamiento">
+                <h5>Entrenamiento</h5>
+                <p>Equipos para mejorar tu rendimiento.</p>
             </div>
         </div>
     </section>
 
-    <section class="container-fluid text-center">
-        <h2>Tiendas</h2>
-        <h4>Nuestras sucursales</h4>
-        <br>
-        <div class="row">
-            <div class="col-sm-4">
-                <img src="Imágenes/tienda_b.jpg" alt="Tienda A" class="img-thumbnail">
-                <h3>Tienda A</h3>
-                <p>Calzado deportivo</p>
-            </div>
-            <div class="col-sm-4">
-                <img src="Imágenes/tienda_a.jpg" alt="Tienda B" class="img-thumbnail">
-                <h3>Tienda B</h3>
-                <p>Accesorios acuáticos y aventura</p>
-            </div>
-            <div class="col-sm-4">
-                <img src="Imágenes/tienda_c.jpg" alt="Tienda C" class="img-thumbnail">
-                <h3>Tienda C</h3>
-                <p>Material de montaña</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Seccion: Innovacion Deportiva -->
-    <section class="seccion-innovacion">
-        <h2>¿Qué es la Innovación Deportiva?</h2>
-        <p>
-            La innovación deportiva impulsa el desarrollo de nuevos materiales, tecnologías y métodos de entrenamiento
-            que mejoran el rendimiento de los atletas y la experiencia de los aficionados.
-            En Innovacion Deportiva, nos comprometemos a llevar lo último en tendencias y equipamiento
-            para que cada deportista alcance su máximo potencial.
+    <section class="tienda-section container-fluid">
+        <h2>Tienda</h2>
+        <p class="mx-auto" style="max-width: 500px;">
+            Encuentra nuestras tiendas físicas y visita la sucursal más cercana.
         </p>
-    </section>
 
-    <!-- Video YouTube -->
-    <section class="seccion-video">
-        <h2>Deportes en Acción</h2>
-        <div class="video-responsive">
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/f1Mz0kbPvko?si=QDIGJ2-eZGiRjot3"
-                title="YouTube video player" frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h3 class="mt-4">Nuestras sucursales</h3>
+
+        <div class="row mt-4 justify-content-center">
+            <div class="col-md-3">
+                <img src="tienda_aa1.jpg" class="tienda-img" alt="Sucursal Centro">
+                <h5>Sucursal Centro</h5>
+                <p>San Salvador</p>
+            </div>
+            <div class="col-md-3">
+                <img src="tienda_bb2.jpg" class="tienda-img" alt="Sucursal Norte">
+                <h5>Sucursal Norte</h5>
+                <p>Santa Tecla</p>
+            </div>
+            <div class="col-md-3">
+                <img src="tienda_cc3.jpg" class="tienda-img" alt="Sucursal Sur">
+                <h5>Sucursal Sur</h5>
+                <p>Soyapango</p>
+            </div>
         </div>
     </section>
 
-</body>
-<footer class="container-fluid text-center" style="padding: 20px; background-color: #333; color: white;">
-    <p>Derechos reservados - Cristopherv Adonnis Menjivar Rivera</p>
-</footer>
+    <section class="team-section container">
+        <h2 class="mb-1">Equipo de trabajo</h2>
+        <p class="mb-5">Asistencia inmediata y personalizada</p>
 
+        <div class="row">
+            <div class="col-md-3 team-member">
+                <img src="ser11.png" alt="Juan Escobar" class="img-fluid">
+                <p>Asignación de posiciones, coordinar y analizar las funciones administrativas</p>
+                <h5>Juan Escobar</h5>
+                <span>Gerente general</span>
+            </div>
+
+            <div class="col-md-3 team-member">
+                <img src="ser22.png" alt="Adriana Fuentes" class="img-fluid">
+                <p>Optimizar los resultados de las ventas de la organización.</p>
+                <h5>Adriana Fuentes</h5>
+                <span>Ejecutiva de ventas</span>
+            </div>
+
+            <div class="col-md-3 team-member">
+                <img src="ser33.png" alt="Pedro Arana" class="img-fluid">
+                <p>Gestionar, planificar y controlar las finanzas de la organización.</p>
+                <h5>Pedro Arana</h5>
+                <span>Gerente financiero</span>
+            </div>
+
+            <div class="col-md-3 team-member">
+                <img src="ser44.png" alt="Vicky Figueroa" class="img-fluid">
+                <p>Planear, coordinar y supervisar las actividades profesionales.</p>
+                <h5>Vicky Figueroa</h5>
+                <span>Gerente de recursos humanos</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p class="mb-0">Derechos reservados - CRISTOPHER ADONNIS MENJIVAR RIVERA 3-2 SOFTWARE.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
 </html>
